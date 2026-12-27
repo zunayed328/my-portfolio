@@ -2,7 +2,7 @@
 
 My first portfolio site, a single page made with React and Tailwind CSS. It is kept here as an early project.
 
-The current version is [my-3d_portfolio](https://github.com/zunayed328/my-3d_portfolio), live at [zunayed7.netlify.app](https://zunayed7.netlify.app/).
+My current portfolio is [zunayed.me](https://zunayed.me/). The version in between is [my-3d_portfolio](https://github.com/zunayed328/my-3d_portfolio).
 
 ## Built with
 
