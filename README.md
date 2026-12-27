@@ -1,32 +1,33 @@
-<<<<<<< HEAD
-# React + Vite
+# My Portfolio (first version)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My first portfolio site, a single page made with React and Tailwind CSS. It is kept here as an early project.
 
-Currently, two official plugins are available:
+The current version is [my-3d_portfolio](https://github.com/zunayed328/my-3d_portfolio), live at [zunayed7.netlify.app](https://zunayed7.netlify.app/).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Built with
 
-## React Compiler
+React 19, Vite 7 and Tailwind CSS.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run it locally
 
-## Expanding the ESLint configuration
+You need Node.js 20.19 or newer.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# My Portfolio
+```bash
+git clone https://github.com/zunayed328/my-portfolio.git
+cd my-portfolio
+npm install
+npm install -D tailwindcss@3 postcss autoprefixer
+npm run dev
+```
 
-Welcome to my personal portfolio website.  
-I am a Web Developer & AI Enthusiast.
+The second install adds Tailwind CSS, which is missing from `package.json`.
 
-## Links
-- LinkedIn: [https://www.linkedin.com/in/mohammad-zunayed-7793122a3](https://www.linkedin.com/in/mohammad-zunayed-7793122a3)
-- GitHub: [https://github.com/zunayed328](https://github.com/zunayed328)
-- Email: mdzunayed2002@gmail.com
+Vite prints the local address, usually [http://localhost:5173](http://localhost:5173).
 
-## About
-Built using React, Tailwind CSS, and Vite.
+## License
 
->>>>>>> defdd39cf854f4deafb8ff33d499ee48a192ed35
+[MIT](LICENSE)
+
+## Author
+
+Mohammad Zunayed, [GitHub](https://github.com/zunayed328), [LinkedIn](https://www.linkedin.com/in/mohammad-zunayed-7793122a3/)
